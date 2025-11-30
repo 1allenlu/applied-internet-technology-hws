@@ -1,0 +1,14 @@
+<form method="POST" action="/quiz">
+    <label>{{question}}</label>
+    {{!-- <input type="text" name="answer"> --}}
+    <input type="text" name="answer" value="{{userAnswer}}">
+    <input type="hidden" name="id" value="{{id}}">
+    <button type="submit"> Submit </button>
+</form>
+
+<div>
+    {{#if status}}
+    <p>Status: {{status}}</p>
+    <p>Corrections: {{{corrections}}}</p>
+    {{/if}}
+</div>

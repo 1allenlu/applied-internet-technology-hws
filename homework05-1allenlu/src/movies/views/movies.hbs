@@ -1,0 +1,30 @@
+<h1> Let's Watch Some Movies! </h1>
+<table>
+    <form method="GET" action="/movies">
+        <label for="director">Director: </label>
+        <input type="text" id="director" name="director" placeholder="Enter director name">
+        <button type="submit">Filter</button>
+    </form>
+
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Director</th>
+            <th>Year</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#each movies}}
+        <tr>
+            <td>{{this.title}}</td>
+            <td>{{this.director}}</td>
+            <td>{{this.year}}</td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+
+<br>
+<a href="/movies/add">Add a New Movie</a>
+<br>
+<a href="/mymovies">My Added Movies</a>

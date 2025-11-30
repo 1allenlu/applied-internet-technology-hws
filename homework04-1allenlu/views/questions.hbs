@@ -1,0 +1,36 @@
+<h1>Questionnaire</h1>
+<form method="GET" action="/questions">
+    <input type="text" name="search" placeholder="Search...">
+    <button type="submit">Search</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Question</th>
+            <th>Genre</th>
+            <th>Answers</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#each queries}}
+        <tr>
+            <td>{{question}}</td>
+            <td>{{genre}}</td>
+            <td>
+                {{#each answers}}
+                {{this}}<br>
+                {{/each}}
+            </td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+
+
+<form method="POST" action="/questions">
+    <input type="text" name="question" placeholder="Question...">
+    <input type="text" name="genre" placeholder="Genre...">
+    <input type="text" name="answers" placeholder="Answers...">
+    <button type="submit">Add</button>
+</form>

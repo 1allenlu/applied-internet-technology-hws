@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+main {
+  padding: 1em;
+}
+
+dl > div {
+  margin: 15px;
+  height: 1.5em;
+}
+
+dl > div.selected {
+  background-color: #e0f0e0;
+}
+
+dl > div {
+  margin: 0px;
+  padding: 10px;
+  height: 1.5em;
+}
+
+dt {
+  font-weight: bold;
+  display: inline-block;
+  margin-right: 0.5em;
+}
+
+dt::after {
+  content: ": ";
+}
+
+dd:not(:last-child)::after {
+  content: ", ";
+}
+
+dd {
+  padding: 0px;
+  margin: 0px;
+  display: inline-block;
+  margin-right: 0.25em;
+}
